@@ -23,7 +23,7 @@ All kwtSMS integrations: [kwtsms.com/integrations](https://www.kwtsms.com/integr
 ## Requirements
 
 - FreeScout 1.8 or later (tested on 1.8.249), PHP 7.4 or later with curl and json.
-- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/).
+- A kwtSMS account with API access. [Free test account](https://www.kwtsms.com/cportal/signup/?utm_source=freescout&utm_medium=readme&utm_campaign=integrations).
 
 ## Installation
 
