@@ -8,6 +8,8 @@
 SMS for [FreeScout](https://freescout.net) through [kwtSMS](https://www.kwtsms.com), the SMS gateway for Kuwait and
 the Gulf.
 
+Setup guide and use cases: [kwtsms.com/integrations/freescout.html](https://www.kwtsms.com/integrations/freescout.html)
+
 All kwtSMS integrations: [kwtsms.com/integrations](https://www.kwtsms.com/integrations/)
 
 ## Features
